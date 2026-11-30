@@ -1,9 +1,9 @@
 class Archlens < Formula
   desc "Generate architectural views from lightweight specifications"
   homepage "https://github.com/archlens/ArchLens"
-  url "https://github.com/archlens/ArchLensGo/archive/refs/tags/v1.0.0.tar.gz"
+  url "https://github.com/archlens/ArchLensGo/archive/refs/tags/v1.0.1.tar.gz"
   
-  sha256 "50f7166869c0adc32656319290978bd25bd2b0917f86157ec1a0ccc445efcb8e"
+  sha256 "7533a0afb718f810a3adbc6c652b1a72fb699f8cbf04d7b0763828c365cd9103"
   license "MIT"
 
   depends_on "go" => :build
